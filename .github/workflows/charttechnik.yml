@@ -26,6 +26,6 @@ jobs:
         run: |
           git config user.name "charttechnik-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/charttechnik.json
+          git add data/
           git diff --cached --quiet || git commit -m "Charttechnik $(date -u +%Y-%m-%d_%H:%M)"
           git push
