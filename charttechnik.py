@@ -4,9 +4,13 @@ Quelle der Titel: Google Sheet "Watchlist Core" (Spalte A ab Zeile 2),
 Zuordnung zum Ticker über tickers.csv. Kursdaten: Yahoo Finance (yfinance),
 Tagesschlusskurse, 2 Jahre Historie.
 
-Ergebnis: data/charttechnik.json (Stand je Titel plus Signale des letzten Handelstags).
+Ergebnis:
+- data/charttechnik.json (Stand je Titel plus Signale des letzten Handelstags)
+- data/watchlist.csv (unveränderte Kopie des Google Sheets, alle Spalten).
+  Die Aktien-Agenten lesen diese Datei, weil sie das Sheet selbst nicht abrufen
+  können. Ist das Sheet nicht lesbar, bleibt die letzte gute Kopie stehen.
 """
-import csv, io, json, sys, unicodedata, urllib.request
+import csv, io, json, os, sys, unicodedata, urllib.request
 from datetime import datetime, timezone
 
 import pandas as pd
@@ -25,13 +29,34 @@ def load_mapping(path="tickers.csv"):
         return list(csv.DictReader(f))
 
 
-def load_sheet_names():
+def load_sheet():
+    """Liefert (Namen aus Spalte A ab Zeile 2, CSV-Text des Sheets) oder (None, None)."""
     try:
         with urllib.request.urlopen(SHEET_CSV, timeout=30) as r:
-            rows = list(csv.reader(io.StringIO(r.read().decode("utf-8"))))
-        return [row[0].strip() for row in rows[1:] if row and row[0].strip()]
+            text = r.read().decode("utf-8-sig")
+        if text.lstrip().startswith("<"):  # HTML statt CSV (z. B. Login-Seite)
+            raise ValueError("Antwort ist kein CSV")
+        rows = list(csv.reader(io.StringIO(text)))
+        names = [row[0].strip() for row in rows[1:] if row and row[0].strip()]
+        if not names:
+            raise ValueError("Sheet enthält keine Titel")
+        return names, text
     except Exception as e:  # Sheet nicht lesbar -> alle Titel aus tickers.csv
         print(f"Sheet nicht lesbar: {e}", file=sys.stderr)
+        return None, None
+
+
+def write_watchlist_csv(text, path="data/watchlist.csv"):
+    with open(path, "w", encoding="utf-8", newline="") as f:
+        f.write(text if text.endswith("\n") else text + "\n")
+
+
+def previous_stand(path="data/charttechnik.json"):
+    """Zeitpunkt der letzten erfolgreich geschriebenen watchlist.csv (aus dem letzten Lauf)."""
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f).get("watchlist_csv_stand_utc")
+    except Exception:
         return None
 
 
@@ -137,8 +162,16 @@ def fetch(tickers):
 
 
 def main():
+    os.makedirs("data", exist_ok=True)
+    jetzt = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     mapping = load_mapping()
-    titles, unknown, quelle = select_titles(mapping, load_sheet_names())
+    sheet_names, sheet_text = load_sheet()
+    if sheet_text is not None:
+        write_watchlist_csv(sheet_text)
+        csv_stand, csv_titel = jetzt, len(sheet_names)
+    else:
+        csv_stand, csv_titel = previous_stand(), None
+    titles, unknown, quelle = select_titles(mapping, sheet_names)
     tickers = [t["ticker"] for t in titles]
     closes = fetch(tickers)
     result, fehler = {}, []
@@ -154,8 +187,10 @@ def main():
     for i, (_, k) in enumerate(reversed(ranked), 1):
         result[k]["momentum_rang_3m"] = i
     out = {
-        "erstellt_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "erstellt_utc": jetzt,
         "watchlist_quelle": quelle,
+        "watchlist_csv_stand_utc": csv_stand,
+        "watchlist_csv_titel": csv_titel,
         "anzahl_titel": len(result),
         "ohne_daten": fehler,
         "unbekannte_namen_im_sheet": unknown,
