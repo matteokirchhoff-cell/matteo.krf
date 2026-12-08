@@ -1,12 +1,10 @@
 {
- "erstellt_utc": "2026-12-08T05:26:31Z",
+ "erstellt_utc": "2026-12-08T07:45:10Z",
  "watchlist_quelle": "Google Sheet",
- "watchlist_csv_stand_utc": "2026-12-08T05:26:31Z",
+ "watchlist_csv_stand_utc": "2026-12-08T07:45:10Z",
  "watchlist_csv_titel": 61,
- "anzahl_titel": 60,
- "ohne_daten": [
-  "ASML.AS"
- ],
+ "anzahl_titel": 61,
+ "ohne_daten": [],
  "unbekannte_namen_im_sheet": [],
  "ohne_charttechnik_gewuenscht": [],
  "auto_zuordnungen": [],
@@ -91,6 +89,26 @@
    "name": "Apple",
    "momentum_rang_3m": 20
   },
+  "ASML.AS": {
+   "datum": "2026-12-04",
+   "kurs": 1235.0,
+   "kurs_vortag": 1263.8,
+   "sma50": 1401.55,
+   "sma200": 1397.37,
+   "abstand_sma50_pct": -11.88,
+   "abstand_sma200_pct": -11.62,
+   "sma50_ueber_sma200": true,
+   "rsi14": 45.2,
+   "hoch_52w": 1717.03,
+   "tief_52w": 868.69,
+   "perf_1m_pct": -1.2,
+   "perf_3m_pct": -18.53,
+   "perf_6m_pct": -21.44,
+   "perf_12m_pct": 30.4,
+   "signale": [],
+   "name": "ASML",
+   "momentum_rang_3m": 49
+  },
   "CSCO": {
    "datum": "2026-12-07",
    "kurs": 110.64,
@@ -149,7 +167,7 @@
    "perf_12m_pct": 199.53,
    "signale": [],
    "name": "Micron Technology",
-   "momentum_rang_3m": 56
+   "momentum_rang_3m": 57
   },
   "MSFT": {
    "datum": "2026-12-07",
@@ -229,7 +247,7 @@
    "perf_12m_pct": -28.35,
    "signale": [],
    "name": "NVIDIA",
-   "momentum_rang_3m": 60
+   "momentum_rang_3m": 61
   },
   "SU.PA": {
    "datum": "2026-12-04",
@@ -249,7 +267,7 @@
    "perf_12m_pct": 0.29,
    "signale": [],
    "name": "Schneider Electric",
-   "momentum_rang_3m": 52
+   "momentum_rang_3m": 53
   },
   "NOW": {
    "datum": "2026-12-07",
@@ -269,7 +287,7 @@
    "perf_12m_pct": -50.24,
    "signale": [],
    "name": "ServiceNow",
-   "momentum_rang_3m": 58
+   "momentum_rang_3m": 59
   },
   "V": {
    "datum": "2026-12-07",
@@ -451,7 +469,7 @@
    "perf_12m_pct": -5.12,
    "signale": [],
    "name": "Caterpillar",
-   "momentum_rang_3m": 55
+   "momentum_rang_3m": 56
   },
   "KO": {
    "datum": "2026-12-07",
@@ -553,7 +571,7 @@
    "perf_12m_pct": 19.02,
    "signale": [],
    "name": "HSBC",
-   "momentum_rang_3m": 49
+   "momentum_rang_3m": 50
   },
   "KLAC": {
    "datum": "2026-12-07",
@@ -573,7 +591,7 @@
    "perf_12m_pct": 16.64,
    "signale": [],
    "name": "KLA",
-   "momentum_rang_3m": 54
+   "momentum_rang_3m": 55
   },
   "LRCX": {
    "datum": "2026-12-07",
@@ -593,7 +611,7 @@
    "perf_12m_pct": 21.77,
    "signale": [],
    "name": "Lam Research",
-   "momentum_rang_3m": 59
+   "momentum_rang_3m": 60
   },
   "LIN": {
    "datum": "2026-12-07",
@@ -698,7 +716,7 @@
    "perf_12m_pct": 12.25,
    "signale": [],
    "name": "Rio Tinto",
-   "momentum_rang_3m": 50
+   "momentum_rang_3m": 51
   },
   "SDZ.SW": {
    "datum": "2026-12-07",
@@ -840,7 +858,7 @@
    "perf_12m_pct": -2.05,
    "signale": [],
    "name": "Eaton",
-   "momentum_rang_3m": 51
+   "momentum_rang_3m": 52
   },
   "FTNT": {
    "datum": "2026-12-07",
@@ -980,7 +998,7 @@
    "perf_12m_pct": 16.55,
    "signale": [],
    "name": "GE Vernova",
-   "momentum_rang_3m": 53
+   "momentum_rang_3m": 54
   },
   "GLW": {
    "datum": "2026-12-07",
@@ -1000,7 +1018,7 @@
    "perf_12m_pct": 26.3,
    "signale": [],
    "name": "Corning",
-   "momentum_rang_3m": 57
+   "momentum_rang_3m": 58
   },
   "TJX": {
    "datum": "2026-12-07",
