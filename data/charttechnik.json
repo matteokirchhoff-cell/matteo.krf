@@ -1,7 +1,7 @@
 {
- "erstellt_utc": "2026-12-11T04:14:31Z",
+ "erstellt_utc": "2026-12-11T08:13:49Z",
  "watchlist_quelle": "Google Sheet",
- "watchlist_csv_stand_utc": "2026-12-11T04:14:31Z",
+ "watchlist_csv_stand_utc": "2026-12-11T08:13:49Z",
  "watchlist_csv_titel": 61,
  "anzahl_titel": 61,
  "ohne_daten": [],
@@ -521,7 +521,7 @@
    "perf_12m_pct": 49.35,
    "signale": [],
    "name": "Deutsche Börse",
-   "momentum_rang_3m": 9
+   "momentum_rang_3m": 8
   },
   "ENEL.MI": {
    "datum": "2026-12-09",
@@ -683,7 +683,7 @@
    "perf_12m_pct": 24.19,
    "signale": [],
    "name": "Mastercard",
-   "momentum_rang_3m": 8
+   "momentum_rang_3m": 7
   },
   "RSG": {
    "datum": "2026-12-10",
@@ -972,24 +972,24 @@
    "momentum_rang_3m": 12
   },
   "ASSA-B.ST": {
-   "datum": "2026-12-09",
-   "kurs": 409.4,
-   "kurs_vortag": 409.6,
-   "sma50": 378.43,
-   "sma200": 352.96,
-   "abstand_sma50_pct": 8.18,
-   "abstand_sma200_pct": 15.99,
+   "datum": "2026-12-11",
+   "kurs": 394.9,
+   "kurs_vortag": 409.4,
+   "sma50": 379.37,
+   "sma200": 353.05,
+   "abstand_sma50_pct": 4.09,
+   "abstand_sma200_pct": 11.85,
    "sma50_ueber_sma200": true,
-   "rsi14": 69.7,
+   "rsi14": 51.1,
    "hoch_52w": 410.5,
    "tief_52w": 315.56,
-   "perf_1m_pct": 5.33,
-   "perf_3m_pct": 21.01,
-   "perf_6m_pct": 22.08,
-   "perf_12m_pct": 15.39,
+   "perf_1m_pct": 0.61,
+   "perf_3m_pct": 16.55,
+   "perf_6m_pct": 16.08,
+   "perf_12m_pct": 12.18,
    "signale": [],
    "name": "Assa Abloy",
-   "momentum_rang_3m": 7
+   "momentum_rang_3m": 9
   },
   "GEV": {
    "datum": "2026-12-10",
