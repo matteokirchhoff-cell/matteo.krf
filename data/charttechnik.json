@@ -1,7 +1,7 @@
 {
- "erstellt_utc": "2026-12-16T23:15:11Z",
+ "erstellt_utc": "2026-12-17T02:28:51Z",
  "watchlist_quelle": "Google Sheet",
- "watchlist_csv_stand_utc": "2026-12-16T23:15:11Z",
+ "watchlist_csv_stand_utc": "2026-12-17T02:28:51Z",
  "watchlist_csv_titel": 61,
  "anzahl_titel": 61,
  "ohne_daten": [],
@@ -47,7 +47,7 @@
    "perf_12m_pct": -13.46,
    "signale": [],
    "name": "Alphabet",
-   "momentum_rang_3m": 55
+   "momentum_rang_3m": 56
   },
   "AMZN": {
    "datum": "2026-12-16",
@@ -170,7 +170,7 @@
     "KURS_UEBER_50T"
    ],
    "name": "Micron Technology",
-   "momentum_rang_3m": 51
+   "momentum_rang_3m": 50
   },
   "MSFT": {
    "datum": "2026-12-16",
@@ -213,21 +213,21 @@
    "momentum_rang_3m": 11
   },
   "NG.L": {
-   "datum": "2026-12-16",
-   "kurs": 1241.0,
-   "kurs_vortag": 1247.5,
-   "sma50": 1238.44,
-   "sma200": 1230.71,
-   "abstand_sma50_pct": 0.21,
-   "abstand_sma200_pct": 0.84,
+   "datum": "2026-12-15",
+   "kurs": 1247.5,
+   "kurs_vortag": 1249.5,
+   "sma50": 1236.62,
+   "sma200": 1231.23,
+   "abstand_sma50_pct": 0.88,
+   "abstand_sma200_pct": 1.32,
    "sma50_ueber_sma200": true,
-   "rsi14": 45.9,
+   "rsi14": 48.3,
    "hoch_52w": 1399.46,
    "tief_52w": 1104.85,
-   "perf_1m_pct": -1.18,
-   "perf_3m_pct": 8.12,
-   "perf_6m_pct": 1.65,
-   "perf_12m_pct": 8.47,
+   "perf_1m_pct": -2.53,
+   "perf_3m_pct": 7.79,
+   "perf_6m_pct": 2.94,
+   "perf_12m_pct": 11.28,
    "signale": [],
    "name": "National Grid",
    "momentum_rang_3m": 19
@@ -393,24 +393,24 @@
    "momentum_rang_3m": 36
   },
   "BARC.L": {
-   "datum": "2026-12-16",
-   "kurs": 383.0,
-   "kurs_vortag": 385.9,
-   "sma50": 417.4,
-   "sma200": 453.11,
-   "abstand_sma50_pct": -8.24,
-   "abstand_sma200_pct": -15.47,
+   "datum": "2026-12-15",
+   "kurs": 385.9,
+   "kurs_vortag": 400.7,
+   "sma50": 418.38,
+   "sma200": 453.35,
+   "abstand_sma50_pct": -7.76,
+   "abstand_sma200_pct": -14.88,
    "sma50_ueber_sma200": false,
-   "rsi14": 32.1,
+   "rsi14": 33.2,
    "hoch_52w": 530.34,
    "tief_52w": 373.86,
-   "perf_1m_pct": -8.13,
-   "perf_3m_pct": -17.14,
-   "perf_6m_pct": -25.77,
-   "perf_12m_pct": -16.38,
+   "perf_1m_pct": -9.82,
+   "perf_3m_pct": -19.41,
+   "perf_6m_pct": -22.26,
+   "perf_12m_pct": -14.31,
    "signale": [],
    "name": "Barclays",
-   "momentum_rang_3m": 49
+   "momentum_rang_3m": 51
   },
   "BLK": {
    "datum": "2026-12-16",
@@ -557,26 +557,24 @@
    "momentum_rang_3m": 5
   },
   "HSBA.L": {
-   "datum": "2026-12-16",
-   "kurs": 1154.6,
-   "kurs_vortag": 1180.2,
-   "sma50": 1308.72,
-   "sma200": 1386.47,
-   "abstand_sma50_pct": -11.78,
-   "abstand_sma200_pct": -16.72,
+   "datum": "2026-12-15",
+   "kurs": 1180.2,
+   "kurs_vortag": 1215.2,
+   "sma50": 1313.79,
+   "sma200": 1387.01,
+   "abstand_sma50_pct": -10.17,
+   "abstand_sma200_pct": -14.91,
    "sma50_ueber_sma200": false,
-   "rsi14": 27.5,
+   "rsi14": 30.5,
    "hoch_52w": 1597.23,
    "tief_52w": 1111.33,
-   "perf_1m_pct": -12.52,
-   "perf_3m_pct": -23.66,
-   "perf_6m_pct": -20.44,
-   "perf_12m_pct": 3.89,
-   "signale": [
-    "RSI_UNTER_30"
-   ],
+   "perf_1m_pct": -12.38,
+   "perf_3m_pct": -23.23,
+   "perf_6m_pct": -17.55,
+   "perf_12m_pct": 4.97,
+   "signale": [],
    "name": "HSBC",
-   "momentum_rang_3m": 56
+   "momentum_rang_3m": 55
   },
   "KLAC": {
    "datum": "2026-12-16",
@@ -699,21 +697,21 @@
    "momentum_rang_3m": 15
   },
   "RIO.L": {
-   "datum": "2026-12-16",
-   "kurs": 5789.0,
-   "kurs_vortag": 5849.0,
-   "sma50": 6225.9,
-   "sma200": 7010.32,
-   "abstand_sma50_pct": -7.02,
-   "abstand_sma200_pct": -17.42,
+   "datum": "2026-12-15",
+   "kurs": 5849.0,
+   "kurs_vortag": 5915.0,
+   "sma50": 6250.56,
+   "sma200": 7017.31,
+   "abstand_sma50_pct": -6.42,
+   "abstand_sma200_pct": -16.65,
    "sma50_ueber_sma200": false,
-   "rsi14": 38.1,
+   "rsi14": 40.1,
    "hoch_52w": 8306.27,
    "tief_52w": 5527.0,
-   "perf_1m_pct": -4.36,
-   "perf_3m_pct": -19.8,
-   "perf_6m_pct": -22.93,
-   "perf_12m_pct": 0.67,
+   "perf_1m_pct": -4.89,
+   "perf_3m_pct": -20.17,
+   "perf_6m_pct": -20.88,
+   "perf_12m_pct": 3.33,
    "signale": [],
    "name": "Rio Tinto",
    "momentum_rang_3m": 52
@@ -1102,7 +1100,7 @@
    "perf_12m_pct": -28.78,
    "signale": [],
    "name": "Uber Technologies",
-   "momentum_rang_3m": 50
+   "momentum_rang_3m": 49
   },
   "DG.PA": {
    "datum": "2026-12-15",
