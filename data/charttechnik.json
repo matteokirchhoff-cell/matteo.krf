@@ -1,16 +1,38 @@
 {
- "erstellt_utc": "2027-01-01T18:46:05Z",
+ "erstellt_utc": "2027-01-01T22:27:05Z",
  "watchlist_quelle": "Google Sheet",
- "watchlist_csv_stand_utc": "2027-01-01T18:46:05Z",
+ "watchlist_csv_stand_utc": "2027-01-01T22:27:05Z",
  "watchlist_csv_titel": 61,
  "anzahl_titel": 60,
  "ohne_daten": [
-  "ALV.DE"
+  "ANET"
  ],
  "unbekannte_namen_im_sheet": [],
  "ohne_charttechnik_gewuenscht": [],
  "auto_zuordnungen": [],
  "titel": {
+  "ALV.DE": {
+   "datum": "2026-12-30",
+   "kurs": 486.4,
+   "kurs_vortag": 485.5,
+   "sma50": 458.3,
+   "sma200": 417.9,
+   "abstand_sma50_pct": 6.13,
+   "abstand_sma200_pct": 16.39,
+   "sma50_ueber_sma200": true,
+   "rsi14": 67.9,
+   "hoch_52w": 486.0,
+   "tief_52w": 329.06,
+   "perf_1m_pct": 4.96,
+   "perf_3m_pct": 16.84,
+   "perf_6m_pct": 15.86,
+   "perf_12m_pct": 29.56,
+   "signale": [
+    "NEUES_52W_HOCH"
+   ],
+   "name": "Allianz",
+   "momentum_rang_3m": 13
+  },
   "GOOGL": {
    "datum": "2026-12-31",
    "kurs": 281.25,
@@ -437,7 +459,7 @@
    "perf_12m_pct": 11.39,
    "signale": [],
    "name": "Broadcom",
-   "momentum_rang_3m": 17
+   "momentum_rang_3m": 18
   },
   "CAT": {
    "datum": "2026-12-31",
@@ -497,7 +519,7 @@
    "perf_12m_pct": 49.41,
    "signale": [],
    "name": "Deutsche Börse",
-   "momentum_rang_3m": 15
+   "momentum_rang_3m": 16
   },
   "ENEL.MI": {
    "datum": "2026-12-30",
@@ -517,7 +539,7 @@
    "perf_12m_pct": 16.95,
    "signale": [],
    "name": "Enel",
-   "momentum_rang_3m": 14
+   "momentum_rang_3m": 15
   },
   "HEI.DE": {
    "datum": "2026-12-30",
@@ -803,26 +825,6 @@
    "name": "Waste Management",
    "momentum_rang_3m": 9
   },
-  "ANET": {
-   "datum": "2026-12-31",
-   "kurs": 228.02,
-   "kurs_vortag": 233.24,
-   "sma50": 193.39,
-   "sma200": 177.79,
-   "abstand_sma50_pct": 17.91,
-   "abstand_sma200_pct": 28.26,
-   "sma50_ueber_sma200": true,
-   "rsi14": 63.0,
-   "hoch_52w": 234.69,
-   "tief_52w": 116.13,
-   "perf_1m_pct": 16.51,
-   "perf_3m_pct": 11.51,
-   "perf_6m_pct": 42.52,
-   "perf_12m_pct": 72.17,
-   "signale": [],
-   "name": "Arista Networks",
-   "momentum_rang_3m": 19
-  },
   "ETN": {
    "datum": "2026-12-31",
    "kurs": 324.49,
@@ -883,7 +885,7 @@
     "NEUES_52W_HOCH"
    ],
    "name": "Ferrari",
-   "momentum_rang_3m": 18
+   "momentum_rang_3m": 19
   },
   "RMS.PA": {
    "datum": "2026-12-31",
@@ -965,7 +967,7 @@
    "perf_12m_pct": 14.35,
    "signale": [],
    "name": "Assa Abloy",
-   "momentum_rang_3m": 16
+   "momentum_rang_3m": 17
   },
   "GEV": {
    "datum": "2026-12-31",
@@ -1209,7 +1211,7 @@
    "perf_12m_pct": 23.62,
    "signale": [],
    "name": "Eli Lilly",
-   "momentum_rang_3m": 13
+   "momentum_rang_3m": 14
   },
   "AMD": {
    "datum": "2026-12-31",
